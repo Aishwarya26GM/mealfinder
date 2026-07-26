@@ -1,55 +1,95 @@
 # MealFinder
 
-MealFinder is a responsive web application built with Vue.js that allows users to discover recipes using TheMealDB API. Users can search meals by name, browse recipes alphabetically, explore ingredients, and view complete cooking instructions with ingredient lists and video tutorials.
+MealFinder is a recipe discovery web application built using Vue 3 and Vite. The application integrates with the TheMealDB REST API to allow users to search meals, browse recipes by first letter or ingredient, and view detailed recipe information. The project demonstrates modern Vue.js development practices including centralized state management, client-side routing, reusable components, and responsive UI design.
 
 ## Features
 
 - Search meals by name
-- Browse meals by first letter (A–Z)
-- Explore recipes by ingredient
+- Browse meals alphabetically (A–Z)
+- Browse meals by ingredient
 - View complete recipe details
-- Watch recipe tutorials via YouTube
-- Responsive design for desktop and mobile
-- Fast client-side routing with Vue Router
-- State management using Vuex
+- Display ingredients and measurements
+- YouTube recipe tutorial links
+- Responsive user interface
+- Shared application layout with navigation
+- URL-driven navigation and state persistence
 
 ## Tech Stack
 
-- Vue 3
-- Vue Router
-- Vuex
+### Frontend
+- Vue.js 3 (Composition API)
 - Vite
+- JavaScript (ES6+)
+- HTML5
+- CSS3
 - Tailwind CSS
+
+### Routing
+- Vue Router
+
+### State Management
+- Vuex
+
+### HTTP Client
 - Axios
-- TheMealDB API
+
+### API
+- TheMealDB REST API
+
+## Project Architecture
+
+```
+src/
+├── components/
+│   ├── DefaultLayout.vue
+│   ├── Navbar.vue
+│   ├── Meals.vue
+│   ├── MealItem.vue
+│   └── YoutubeButton.vue
+│
+├── views/
+│   ├── Home.vue
+│   ├── MealsByName.vue
+│   ├── MealsByLetter.vue
+│   ├── Ingredients.vue
+│   ├── MealsByIngredient.vue
+│   └── MealDetails.vue
+│
+├── router/
+├── store/
+├── filters/
+├── axiosClient.js
+├── App.vue
+└── main.js
+```
 
 ## Installation
 
-Clone the repository:
+Clone the repository
 
 ```bash
 git clone https://github.com/Aishwarya26GM/mealfinder.git
 ```
 
-Navigate to the project directory:
+Navigate to the project
 
 ```bash
 cd mealfinder
 ```
 
-Install dependencies:
+Install dependencies
 
 ```bash
 npm install
 ```
 
-Create an environment file:
+Create the environment file
 
 ```bash
 cp .env.example .env
 ```
 
-Start the development server:
+Start the development server
 
 ```bash
 npm run dev
@@ -63,55 +103,39 @@ http://localhost:3000
 
 ## Build
 
-To create a production build:
+Build the project for production
 
 ```bash
 npm run build
 ```
 
-Preview the production build:
+Preview the production build
 
 ```bash
 npm run preview
 ```
 
-## Project Structure
+## Key Concepts Implemented
 
-```
-mealfinder/
-│
-├── public/
-├── src/
-│   ├── components/
-│   ├── views/
-│   ├── router/
-│   ├── store/
-│   ├── filters/
-│   ├── App.vue
-│   └── main.js
-│
-├── index.html
-├── package.json
-└── vite.config.js
-```
+- Vue 3 Composition API
+- Component-based architecture
+- Vue Router with nested routes
+- Centralized state management using Vuex
+- REST API integration using Axios
+- Reusable UI components
+- Environment-based configuration
+- Responsive design with Tailwind CSS
 
-## API
+## Future Enhancements
 
-This project uses the public **TheMealDB API** to fetch recipe information.
-
-Documentation:
-https://www.themealdb.com/api.php
-
-## Future Improvements
-
+- User authentication
 - Favorite meals
-- Dark mode
+- Meal categories and filters
 - Pagination
-- Advanced filtering
-- Meal categories
+- Loading and error handling improvements
+- Migration from Vuex to Pinia
+- Unit and end-to-end testing
 
 ## Author
 
 **Aishwarya Girish**
-
-
