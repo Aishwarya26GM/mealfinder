@@ -1,0 +1,32 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body, #app {
+  height: 100%;
+  min-height: 100vh;
+}
+
+/* subtle scale on letter chips */
+.letter-chip {
+  transition: transform 150ms ease, background-color 150ms ease, color 150ms ease;
+}
+.letter-chip:hover {
+  transform: scale(1.12);
+}
+
+/* card image zoom on hover */
+.meal-card-image {
+  transition: transform 300ms ease;
+}
+.meal-card:hover .meal-card-image {
+  transform: scale(1.06);
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-thumb {
+  background-color: #fdba74;
+  border-radius: 9999px;
+}
